@@ -1,0 +1,3 @@
+# Community feedback
+
+Kinetiq is closed-source freeware. We welcome feature requests, bug reports, usability ideas and compatibility reports through the official public release repository's Issues tab. Please include the app version/build, device/iOS version and reproduction steps, without credentials, personal data or copyrighted media files. Do not attach private source, patched binaries, signing certificates or secrets. The maintainers do not solicit source-code pull requests from the public. Feedback may be used as described in the KPSL. Security-sensitive reports should follow SECURITY.md. Sharing official download links is encouraged.
